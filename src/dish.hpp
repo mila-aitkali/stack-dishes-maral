@@ -1,15 +1,18 @@
+#pragma once
 #include <string>
-
+using namespace std;
+ 
 class Dish {
   private:
-    std::string description;
-
+    string description;
+ 
   public:
-    Dish(std::string description) {
+    Dish(string description) {
       this->description = description;
     }
-
-    std::string get_description() {
+ 
+    string get_description() {
       return this->description;
     }
-}
+};
+ 
